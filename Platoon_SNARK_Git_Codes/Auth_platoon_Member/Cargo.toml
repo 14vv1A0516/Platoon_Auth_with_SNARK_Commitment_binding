@@ -1,0 +1,13 @@
+[package]
+name = "Auth_platoon_Member"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+ark-bls12-381 = "0.4"
+ark-serialize = "0.4"
+ark-ff = "0.4"
+ark-ec = "0.4"
+calamine = "0.19"
+rand = "0.8"
+sha2 = "0.10"  # Add this dependency

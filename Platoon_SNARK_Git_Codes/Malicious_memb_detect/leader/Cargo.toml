@@ -1,0 +1,16 @@
+[package]
+name = "leader"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+ark-bls12-381 = { version = "0.4.0", features = ["std"] }
+ark-ec = { version = "0.4.0", features = ["std"] }
+ark-ff = { version = "0.4.0", features = ["std"] }
+ark-poly = { version = "0.4.0", features = ["std"] }
+ark-serialize = { version = "0.4.0", features = ["std"] }
+ark-std = { version = "0.4.0" }
+rand = "0.8.5"
+anyhow = "1.0"
+thiserror = "1.0"
+calamine = "0.19"

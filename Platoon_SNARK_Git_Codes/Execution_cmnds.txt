@@ -1,0 +1,30 @@
+To create build release
+-------------------------
+
+cargo build --release
+
+===========================
+
+Platoon Member  lmNsRsl  UO8AgLT  AXLyLvF
+--------------------------
+cargo run "Member VPR" // cargo run  xXitcQn
+
+===========================
+
+Platoon Leader
+--------------------------
+cargo run "Leader_VPR" "#members" // cargo run LUxEQeY 2 
+
+===========================
+RSU 
+---------------------------
+cargo run -- --rsu-id 1 --sdnc-ip 127.0.0.1
+
+
+===========================
+
+SDNC
+---------------------------
+cargo run
+
+===========================
